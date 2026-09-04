@@ -1,20 +1,27 @@
-***
-# ¡Vaya! Nos alegra verte por aquí...
+# 🌙 ¡Bienvenido a LunarCraft!
+¡Vaya! Nos alegra mucho verte por aquí... 💕
 
-Ahora eres un querido LuniUsuario y eres parte de esta gran comunidad 💕.
+Ahora eres un querido LuniUsuario y formas parte oficial de esta gran comunidad. Si estás consultando esta guía, es porque quieres conocer cómo funciona nuestro servidor, estar al tanto de las reglas y descubrir todas las herramientas y mecanismos de ayuda que tenemos preparados para ti.
 
-Si estás aquí, significa que quieres enterarte de cómo funciona el servidor, conocer las reglas y ver los mecanismos de ayuda que tenemos...
+# 🔮 Sobre Nosotros
+LunarCraft fue fundado con el objetivo principal de construir un espacio seguro, armónico y libre de toxicidad, ideal para quienes buscan disfrutar de su tiempo libre en un ambiente tranquilo y entretenido.
 
-***
-# ¡SOBRE NOSOTROS!
-LunarCraft fue creado para crear un ambiente seguro y libre de toxicidad para aquellos jugadores que quieren pasar su tiempo libre en un servidor tranquilo. Actualmente es administrado por tres dueños; MacroCR, IvanSQ y JustGatin 🌙. 
+El proyecto está bajo la administración de:
 
-Para nosotros es un placer ofrecer nuevas mecánicas y sobre todo, armonía dentro del servidor.
-¡Así que, no lo dudes y entra ya!
+> 👑 MacroCR
 
-### INFO:
-🎮 **IP** → play.lunarcraft.us
+> 👑 IvanSQ
 
-🕹️ **Puerto** → 
+> 👑 JustGatin
 
-✨ **Versión Recomendada** → 1.21.4 
+Para todo el equipo directivo es un verdadero placer desarrollar mecánicas innovadoras y fomentar una convivencia sana dentro del juego. ¡Así que no lo pienses más, prepara tu equipo y entra a jugar! ✨
+
+# 🛰️ Información de Acceso Rápido
+> 🎮 IP Principial: play.lunarcraft.us
+
+> 🕹️ Puerto Bedrock: 19132
+
+> ✨ Versión Recomendada: 1.21.4 (Compatible con Java & Bedrock)
+
+
+💡 Si necesitas asistencia adicional o deseas interactuar con otros miembros, recuerda unirte a nuestra comunidad en Discord.
